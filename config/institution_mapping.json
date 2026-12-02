@@ -1056,6 +1056,17 @@
     "note": "IPEDS UnitID 230782 verified against Weber State University, Ogden UT. Ogden-Weber Technical College (230490) is a different institution in the same city and is the trap here."
   },
   {
+    "sheet_institution": "West Los Angeles College",
+    "canonical_name": "West Los Angeles College",
+    "access_id": "CIS262758",
+    "hub_url": "wlac",
+    "institutional_id": "125471",
+    "id_type": "ipeds_unitid",
+    "match_score": 100,
+    "reviewed": true,
+    "note": "IPEDS 125471, Culver City CA. Not 117681 (LACCD district office) or 484862 (University of West Los Angeles). PI Kaleab Gorfu."
+  },
+  {
     "sheet_institution": "Western Carolina University",
     "canonical_name": "Western Carolina University",
     "access_id": "MTH260089",
