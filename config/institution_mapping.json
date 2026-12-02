@@ -990,6 +990,17 @@
     "note": ""
   },
   {
+    "sheet_institution": "University of Texas at Arlington",
+    "canonical_name": "University of Texas at Arlington",
+    "access_id": "CIS261487",
+    "hub_url": "uta",
+    "institutional_id": "228769",
+    "id_type": "ipeds_unitid",
+    "match_score": 94,
+    "reviewed": true,
+    "note": ""
+  },
+  {
     "sheet_institution": "University of Texas, Permian Basin",
     "canonical_name": "University of Texas, Permian Basin",
     "access_id": "CIS261328",
