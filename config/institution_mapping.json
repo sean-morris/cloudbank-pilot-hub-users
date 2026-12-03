@@ -1109,5 +1109,16 @@
     "match_score": 100,
     "reviewed": true,
     "note": "Now deployed as the \"york\" hub (previously no matching pilots.json entry existed). Token is a placeholder pending Sean generating a real one."
+  },
+  {
+    "sheet_institution": "Golden West College",
+    "canonical_name": "Golden West College",
+    "access_id": "CIS262782",
+    "hub_url": "golden",
+    "institutional_id": "115126",
+    "id_type": "ipeds_unitid",
+    "match_score": 100,
+    "reviewed": true,
+    "note": "IPEDS 115126, Huntington Beach CA. PI AJ Edmonds, CS G136 Programming for Data Science."
   }
 ]
