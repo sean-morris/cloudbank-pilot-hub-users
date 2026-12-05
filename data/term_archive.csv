@@ -34,7 +34,7 @@ CSU Long Beach,icor,summer_2025,3.0
 CSU Long Beach,icor,summer_2026,2.0
 CSU Los Angeles,icor,summer_2026,1.0
 CSU Monterey Bay,icor,fall_2025,254.0
-CSU Monterey Bay,icor,fall_2026,582.0
+CSU Monterey Bay,icor,fall_2026,583.0
 CSU Monterey Bay,icor,spring_2026,487.0
 CSU Monterey Bay,icor,summer_2025,5.0
 CSU Monterey Bay,icor,summer_2026,35.0
@@ -67,7 +67,7 @@ Carnegie Mellon University,cloudbank,spring_2026,9.0
 Chabot CC,cloudbank,fall_2025,10.0
 Chabot CC,cloudbank,spring_2026,1.0
 Chaffey College,cloudbank,fall_2025,70.0
-Chaffey College,cloudbank,fall_2026,86.0
+Chaffey College,cloudbank,fall_2026,88.0
 Chaffey College,cloudbank,spring_2026,46.0
 Chaffey College,cloudbank,summer_2025,19.0
 Chaffey College,cloudbank,summer_2026,1.0
@@ -111,7 +111,7 @@ El Camino Community College,cloudbank,fall_2022,6.0
 El Camino Community College,cloudbank,fall_2023,26.0
 El Camino Community College,cloudbank,fall_2024,121.0
 El Camino Community College,cloudbank,fall_2025,94.0
-El Camino Community College,cloudbank,fall_2026,220.0
+El Camino Community College,cloudbank,fall_2026,222.0
 El Camino Community College,cloudbank,spring_2023,16.0
 El Camino Community College,cloudbank,spring_2024,58.0
 El Camino Community College,cloudbank,spring_2025,161.0
@@ -171,7 +171,7 @@ High School,cloudbank,spring_2025,65.0
 High School,cloudbank,spring_2026,24.0
 High School,cloudbank,summer_2025,2.0
 High School,cloudbank,summer_2026,1.0
-Illinois Eastern Community Colleges,cloudbank,fall_2026,13.0
+Illinois Eastern Community Colleges,cloudbank,fall_2026,14.0
 Indiana University Bloomington,cloudbank,fall_2026,42.0
 LA Valley College,cloudbank,spring_2025,1.0
 Laney Community College,cloudbank,fall_2023,21.0
@@ -202,6 +202,7 @@ Los Angeles Community College,cloudbank,summer_2026,1.0
 Mendocino College,cloudbank,fall_2025,6.0
 Merced College,cloudbank,fall_2025,2.0
 Merced College,cloudbank,summer_2025,1.0
+Miami University,cloudbank,fall_2026,1.0
 MiraCosta College,cloudbank,fall_2022,1.0
 MiraCosta College,cloudbank,fall_2024,1.0
 MiraCosta College,cloudbank,fall_2025,8.0
