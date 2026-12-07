@@ -893,13 +893,13 @@
   {
     "sheet_institution": "Spelman College",
     "canonical_name": "Spelman College",
-    "access_id": "CIS251283",
+    "access_id": "CIS262817",
     "hub_url": "spelman",
     "institutional_id": "141060",
     "id_type": "ipeds_unitid",
     "match_score": 100,
     "reviewed": true,
-    "note": ""
+    "note": "New allocation CIS262817 (Dec 2026) with CloudBank Classroom; replaces CIS251283, which ended 2026-11-23 without it."
   },
   {
     "sheet_institution": "Tennessee Technological University",
