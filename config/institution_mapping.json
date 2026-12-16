@@ -585,7 +585,18 @@
   {
     "sheet_institution": "Michigan Technological University",
     "canonical_name": "Michigan Technological University",
-    "access_id": "CIS262082",
+    "access_id": "CIS262181",
+    "hub_url": "mtu",
+    "institutional_id": "171128",
+    "id_type": "ipeds",
+    "match_score": 100,
+    "reviewed": true,
+    "note": "IPEDS 171128 is Michigan Technological University MI"
+  },
+  {
+    "sheet_institution": "Michigan Technological University",
+    "canonical_name": "Michigan Technological University",
+    "access_id": "CIS262181",
     "hub_url": "mtu",
     "institutional_id": "171128",
     "id_type": "ipeds",
