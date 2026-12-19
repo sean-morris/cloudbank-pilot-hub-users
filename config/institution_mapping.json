@@ -55,6 +55,17 @@
     "note": "matched against 'CUNY Borough of Manhattan Community College NY'"
   },
   {
+    "sheet_institution": "Bryn Mawr College",
+    "canonical_name": "Bryn Mawr College",
+    "access_id": "TRA240027",
+    "hub_url": "brynmawr",
+    "institutional_id": "211273",
+    "id_type": "ipeds_unitid",
+    "match_score": 100,
+    "reviewed": true,
+    "note": "IPEDS 211273, Bryn Mawr College PA (single campus). PI Alyssa Pivirotto; spring 2027 courses in computational neuroscience, data feminism and physics."
+  },
+  {
     "sheet_institution": "Cal Poly Humboldt",
     "canonical_name": "Cal Poly Humboldt",
     "access_id": "SEE260027",
