@@ -44,6 +44,7 @@ CSU Northridge,icor,spring_2026,48.0
 CSU Sacramento,icor,fall_2025,152.0
 CSU Sacramento,icor,fall_2026,261.0
 CSU Sacramento,icor,spring_2026,232.0
+CSU Sacramento,icor,spring_2027,1.0
 CSU Sacramento,icor,summer_2025,1.0
 CSU Sacramento,icor,summer_2026,17.0
 CSU San Bernardino,icor,fall_2026,26.0
@@ -59,6 +60,7 @@ Cal Poly Humboldt,cloudbank,fall_2026,130.0
 Cal Poly Humboldt,cloudbank,spring_2024,6.0
 Cal Poly Humboldt,cloudbank,spring_2025,36.0
 Cal Poly Humboldt,cloudbank,spring_2026,191.0
+Cal Poly Humboldt,cloudbank,spring_2027,1.0
 Cal Poly Humboldt,cloudbank,summer_2025,3.0
 Cal Poly Humboldt,cloudbank,summer_2026,3.0
 Cal Poly Pomona,icor,summer_2026,1.0
@@ -96,6 +98,7 @@ Community College San Francisco,cloudbank,spring_2023,2.0
 Community College San Francisco,cloudbank,spring_2024,109.0
 Community College San Francisco,cloudbank,spring_2025,106.0
 Community College San Francisco,cloudbank,spring_2026,151.0
+Community College San Francisco,cloudbank,spring_2027,1.0
 Community College San Francisco,cloudbank,summer_2024,1.0
 Community College San Francisco,cloudbank,summer_2025,1.0
 Community College San Francisco,cloudbank,summer_2026,7.0
@@ -182,6 +185,7 @@ Laney Community College,cloudbank,fall_2026,66.0
 Laney Community College,cloudbank,spring_2024,37.0
 Laney Community College,cloudbank,spring_2025,71.0
 Laney Community College,cloudbank,spring_2026,120.0
+Laney Community College,cloudbank,spring_2027,1.0
 Laney Community College,cloudbank,summer_2025,2.0
 Laney Community College,cloudbank,summer_2026,5.0
 Las Positas College,cloudbank,fall_2026,4.0
