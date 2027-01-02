@@ -10,6 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      id-token: write
 
     steps:
       - name: Checkout repo
@@ -18,7 +19,8 @@ jobs:
       - name: Authenticate to Google Cloud
         uses: google-github-actions/auth@v3
         with:
-          credentials_json: ${{ secrets.GOOGLE_CREDENTIALS }}
+          workload_identity_provider: projects/1045396016572/locations/global/workloadIdentityPools/github/providers/cloudbank-pilot-hub-users
+          service_account: cloudbank-nightly@cal-icor-hubs.iam.gserviceaccount.com
 
       - name: Install sops
         run: |
