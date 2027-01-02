@@ -34,7 +34,7 @@ This repository collects and analyzes user activity data from multiple JupyterHu
    Ensure you have access to the required GCP KMS key used in the `cal-icor-hubs` project.
    Example command:
    ```sh
-   gcloud kms keys add-iam-policy-binding sops \
+   gcloud kms keys add-iam-policy-binding cloudbank-pilots \
      --location=global \
      --keyring=jupyterhubs \
      --member="serviceAccount:cloudbank-nightly@cal-icor-hubs.iam.gserviceaccount.com" \
